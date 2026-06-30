@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DJ Hubson - Profesjonalna Oprawa</title>
+    <style>
+        body {
+            /* Ustala zdjęcie jako tło całej strony */
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('FB_IMG_1782412301757.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        header {
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+        }
+        h1 {
+            color: #ffffff;
+            font-size: 3rem;
+            margin-bottom: 5px;
+            letter-spacing: 2px;
+        }
+        .subtitle {
+            color: #00f0ff;
+            font-size: 1.2rem;
+            margin-top: 0;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+        /* Efekt zamglonego, przezroczystego boksu (tak jak na zrzucie ekranu) */
+        .box {
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+        h2 {
+            color: #ff007f;
+            margin-top: 0;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 1.8rem;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+        }
+        p {
+            color: #f0f0f0;
+            line-height: 1.7;
+            font-size: 1.1rem;
+        }
+        .btn {
+            display: inline-block;
+            background: #ff007f;
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 0, 127, 0.4);
+        }
+        .btn:hover {
+            background: #e0006c;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 0, 127, 0.6);
+        }
+        .team-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            text-align: left;
+            margin-top: 20px;
+        }
+        .team-member {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 5px solid #00f0ff;
+        }
+        footer {
+            margin-top: 50px;
+            color: #aaaaaa;
+            font-size: 0.9rem;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>DJ HUBSON</h1>
+        <p class="subtitle">Osiemnastki | Imprezy Okolicznościowe | Eventy | Kluby | Dyskoteki szkolne | Apele szkolne</p>
+    </header>
+
+    <div class="container">
+
+        <div class="box">
+            <section id="o-mnie" style="margin-bottom: 45px;">
+                <h2>O MNIE</h2>
+                <p style="text-align: justify;">Siemanko! Z tej strony <strong>DJ Hubson</strong>. Rozkręcam imprezy i dbam o to, żeby parkiet płonął do białego rana. Stawiam na czystą energię, mocne bity i świetną zabawę. Miksuję w 100% na żywo na profesjonalnym sprzęcie <em>The Next Beat by Tiësto</em>.</p>
+            </section>
+
+            <section id="zespol">
+                <h2>NASZ ZESPÓŁ</h2>
+                <div class="team-list">
+                    <div class="team-member">
+                        <strong>Karol</strong> – odpowiada za mocne brzmienia. W jego setach znajdziecie gatunki takie jak: METAL, ROCK, HIP-HOP AMERYKAŃSKI.
+                    </div>
+                    <div class="team-member">
+                        <strong>Kuba</strong> – manager zespołu, DJ i akustyk. Dba o idealne brzmienie i miksuje gatunki między innymi: DANCE, POLSKIE hity itp.
+                    </div>
+                    <div class="team-member">
+                        <strong>Miłosz</strong> – niezastąpiony pomocnik obsługi DJ-skiej. Dba o zaplecze techniczne i płynny przebieg imprezy.
+                    </div>
+                    <div class="team-member">
+                        <strong>Eryk</strong> – człowiek od zadań specjalnych. DJ zajmujący się muzyką z gatunkami: DISCO POLO, REMIXY, a na co dzień dba również o bezpieczeństwo jako ochrona.
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="box">
+            <h2>Co gramy?</h2>
+            <p>Moja muzyka to mieszanka największych klubowych hitów, najnowszego rapu, popu oraz energetycznych kawałków radiowych. Dobieram numery tak, aby każdy na sali znalazł coś dla siebie i rzucił się w wir tańca!</p>
+        </div>
+
+        <div class="box">
+            <h2>Zarezerwuj termin</h2>
+            <p>Planujesz osiemnastkę, imprezę firmową lub event? Napisz do mnie lub zadzwoń, aby omówić szczegóły i zarezerwować termin!</p>
+            <p style="font-size: 1.3rem; margin: 10px 0;"><strong>Telefon:</strong> +48 885 531 345</p>
+            <p style="font-size: 1.3rem; margin: 10px 0;"><strong>E-mail:</strong> djhazel446@gmail.com</p>
+            <a href="mailto:djhazel446@gmail.com" class="btn">Napisz do mnie</a>
+        </div>
+
+    </div>
+
+    <footer>
+        &copy; 2026 DJ Hubson. Wszelkie prawa zastrzeżone.
+    </footer>
+
+</body>
+</html>
